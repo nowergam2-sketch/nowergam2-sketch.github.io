@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="ru">
+  <head><meta charset="UTF-8"><title>Salavat / DB</title></head>
+  <body>
+    <script>
+      sessionStorage.redirect = location.href;
+      location.replace(location.origin + location.pathname.split('/').slice(0, -1).join('/') + '/');
+    </script>
+  </body>
+</html>
